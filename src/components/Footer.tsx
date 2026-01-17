@@ -65,11 +65,11 @@ export default function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 relative">
             <a
-              href="tel:+923001234567"
+              href="tel:+923281295453"
               className="btn-glow group flex items-center gap-2 bg-accent hover:bg-accent-light text-white px-8 py-4 rounded-full text-lg font-medium transition-all"
             >
               <Phone className="w-5 h-5" />
-              Call Now: +92 300 1234567
+              Call Now: 0092-328-1295453
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
             <a
@@ -145,11 +145,11 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-muted text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 text-accent" />
-                <span>Office 401, Business Plaza<br />Shahrah-e-Faisal, Karachi</span>
+                <span>F-17, Block No. 8<br />Clifton, Karachi</span>
               </li>
               <li className="flex items-center gap-3 text-muted text-sm">
                 <Phone className="w-4 h-4 text-accent" />
-                <span>+92 300 1234567</span>
+                <span>0092-328-1295453</span>
               </li>
               <li className="flex items-center gap-3 text-muted text-sm">
                 <Mail className="w-4 h-4 text-accent" />
