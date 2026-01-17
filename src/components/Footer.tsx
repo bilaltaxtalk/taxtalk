@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap, ScrollTrigger } from '@/hooks/useGSAP';
 import Image from 'next/image';
-import { Phone, Mail, MapPin, ArrowRight, Facebook, Linkedin, Twitter } from 'lucide-react';
+import { Phone, Mail, MapPin, ArrowRight, Facebook, Linkedin, Instagram } from 'lucide-react';
 
 export default function Footer() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -99,14 +99,14 @@ export default function Footer() {
               Know your tax, stay smart. Expert tax solutions for individuals and businesses in Pakistan.
             </p>
             <div className="flex gap-3">
-              <a href="#" className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-accent/20 transition-colors">
+              <a href="https://www.facebook.com/profile.php?id=61585399494001" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-accent/20 transition-colors">
                 <Facebook className="w-5 h-5 text-muted hover:text-accent" />
+              </a>
+              <a href="https://www.instagram.com/bilalzamantaxtalks/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-accent/20 transition-colors">
+                <Instagram className="w-5 h-5 text-muted hover:text-accent" />
               </a>
               <a href="#" className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-accent/20 transition-colors">
                 <Linkedin className="w-5 h-5 text-muted hover:text-accent" />
-              </a>
-              <a href="#" className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-accent/20 transition-colors">
-                <Twitter className="w-5 h-5 text-muted hover:text-accent" />
               </a>
             </div>
           </div>
